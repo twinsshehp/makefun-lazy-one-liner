@@ -8,8 +8,8 @@ characters, to /output/entry.txt.
 import os
 
 LINE = (
-    "I am so lazy that when my fitness tracker told me to stand up, "
-    "I reported it for harassment."
+    "I am so lazy that I taught my dog to fetch the remote, and now "
+    "we both wait for someone else to change the channel."
 )
 
 
